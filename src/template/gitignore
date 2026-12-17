@@ -1,0 +1,5 @@
+node_modules/
+.DS_Store
+# Output of "tilt-arcade pack". The release workflow commits game.zip and
+# preview.zip at the root, so do not ignore those.
+/dist/

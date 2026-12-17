@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 3,
+  "engine": "tilt-v3",
+  "version": "1.0.0",
+  "name": "My Arcade Game",
+  "genre": "Arcade",
+  "difficulty": "Easy",
+  "description": "Hit the target as often as you can before the timer runs out.",
+  "instructions": "Click, tap or press Space when the ball is over the target.",
+  "primary": "#2463d4",
+  "secondary": "#90ffb7",
+  "discoverable": true,
+  "cabinet": {
+    "form": "upright",
+    "screen": {
+      "width": 1280,
+      "height": 720
+    }
+  },
+  "controls": {
+    "layout": "buttons",
+    "buttons": [
+      "Hit"
+    ]
+  },
+  "vr": "cabinet",
+  "display": "fullscreen",
+  "network": [],
+  "preview": {
+    "file": "preview.zip"
+  },
+  "game": {
+    "file": "game.zip",
+    "entry": "index.html"
+  }
+}

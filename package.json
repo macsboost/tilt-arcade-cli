@@ -1,0 +1,46 @@
+{
+  "name": "tilt-arcade",
+  "version": "0.1.0",
+  "description": "CLI and MCP server for scaffolding, validating, and packing HTML5 games for Tilt Arcade",
+  "license": "MIT",
+  "author": "John McAlpine / MacsBoost",
+  "homepage": "https://tilt-arcade.com/agents.md",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/macsboost/tilt-arcade-cli.git"
+  },
+  "type": "module",
+  "bin": {
+    "tilt-arcade": "./dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "keywords": [
+    "tilt-arcade",
+    "html5-games",
+    "game-dev",
+    "cli",
+    "mcp",
+    "mcp-server",
+    "arcade",
+    "vr",
+    "canvas"
+  ],
+  "scripts": {
+    "build": "rm -rf dist && tsc && node scripts/copy-template.mjs && chmod +x dist/cli.js",
+    "typecheck": "tsc --noEmit",
+    "pretest": "npm run build",
+    "test": "node --test test/*.test.mjs",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.8",
+    "typescript": "^7.1.2"
+  }
+}
